@@ -21,3 +21,6 @@
 * Hit icon
 * Miss icon
 * 12×8 Grid
+
+
+[[assets/assets.gif]]
