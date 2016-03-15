@@ -1,4 +1,6 @@
-Team details
+# Team details
+
+***
 
 Samuel Homes (9506047)
 
