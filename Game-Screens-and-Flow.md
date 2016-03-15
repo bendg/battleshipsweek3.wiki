@@ -1,11 +1,15 @@
-Game Screens and Flow
+# Game Screens and Flow
+
+***
+
+### Game flow:
 
 [[assets/flow.png]]
 
-Menu Screen:
+### Menu Screen:
 
-Options Screen:
+### Options Screen:
 
-Game Screen:
+### Game Screen:
 
 [[assets/gamescreen.gif]]
