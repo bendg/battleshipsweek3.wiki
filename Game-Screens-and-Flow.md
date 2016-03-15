@@ -8,6 +8,8 @@
 
 ### Menu Screen:
 
+[[assets/menu.png]]
+
 ### Options Screen:
 
 [[assets/options.jpg]]

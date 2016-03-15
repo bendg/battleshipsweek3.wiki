@@ -2,4 +2,4 @@
 
 Game name: Battleships
 
-
+[[assets/battleship.png]]

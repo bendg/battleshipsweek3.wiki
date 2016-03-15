@@ -7,7 +7,9 @@
 * Miss sound effect
 * Win sound effect
 * Lose sound effect
+
 ## Visual
+
 * Splash screen
 * Battleship images
      * Submarine, Size: 1
@@ -19,3 +21,6 @@
 * Hit icon
 * Miss icon
 * 12×8 Grid
+
+
+[[assets/assets.gif]]
