@@ -9,9 +9,10 @@
     *Destroyer (3 squares)
 
     *Cruiser (4 squares)
-    *Battleship (5 squares)
-    *Carrier (8 squares)
 
+    *Battleship (5 squares)
+
+    *Carrier (8 squares)
 * Sinking sound effect
 * Hit icon
 * Miss icon
