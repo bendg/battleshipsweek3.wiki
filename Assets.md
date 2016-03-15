@@ -1,3 +1,7 @@
+# Assets
+
+***
+
 * Splash screen
 * Background music
 * Battleship images
