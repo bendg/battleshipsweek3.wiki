@@ -1,3 +1,7 @@
+#Gameplay Overview
+
+***
+
 The game will be a turn based video game based on the popular version of Battleships. The object of the game will be to sink all of your opponents ships first before yours are sunk.
 
 ## Target Platform
