@@ -7,4 +7,5 @@ Menu Screen:
 Options Screen:
 
 Game Screen:
+
 [[assets/gamescreen.gif]]
