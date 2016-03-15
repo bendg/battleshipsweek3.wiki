@@ -1,6 +1,6 @@
 Game Screens and Flow
 
-[[images/flow.png]]
+[[assets/flow.png]]
 
 Menu Screen:
 
