@@ -20,4 +20,4 @@
 * Sinking sound effect
 * Hit icon
 * Miss icon
-* 8×8 Grid
+* 12×8 Grid
