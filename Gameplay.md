@@ -4,17 +4,17 @@ In Battleship there are two sides, each player has two grids each that are 10x10
 
 Each player will get 6 ships
 
-****Submarine, Size: 1 ****
+****Submarine, Size: 1****
 
-Frigate, Size: 2
+****Frigate, Size: 2****
 
-Destroyer, Size: 3
+****Destroyer, Size: 3****
 
-Cruiser, Size: 4
+****Cruiser, Size: 4****
 
-Battleship, Size: 5
+****Battleship, Size: 5****
 
-Aircraft Carrier, Size: 8****
+****Aircraft Carrier, Size: 8****
 
 Once each player has chosen where they want their ships to be, the game begins. Each round players will take turns to choose a location on the grid to fire a shot at. The attacking player must announce which grid location they wish to fire upon, the defending player must then declare whether or not the shot was a ‘hit’ or ‘miss’. This process continues taking turns one by one.
  
