@@ -7,7 +7,9 @@
 * Miss sound effect
 * Win sound effect
 * Lose sound effect
+
 ## Visual
+
 * Splash screen
 * Battleship images
      * Submarine, Size: 1
