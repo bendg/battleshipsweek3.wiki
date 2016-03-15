@@ -10,6 +10,8 @@
 
 ### Options Screen:
 
+[[assets/options.jpg]]
+
 ### Game Screen:
 
 [[assets/gamescreen.gif]]
