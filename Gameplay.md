@@ -1,4 +1,6 @@
-Gameplay
+# Gameplay
+
+***
 
 In Battleship there are two sides, each player has two grids each that are 8x8. On the first grid the players will place their respective ships and mark where the enemy has shot with, and on the other grid they will mark the shots that they have made on enemy ships. 
 
