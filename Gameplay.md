@@ -4,7 +4,7 @@ In Battleship there are two sides, each player has two grids each that are 10x10
 
 Each player will get 6 ships
 
-****Submarine, Size: 1 
+****Submarine, Size: 1 ****
 
 Frigate, Size: 2
 
